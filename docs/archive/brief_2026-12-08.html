@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research Morning Brief — Tuesday, December 8, 2026</title>
+<style>
+  :root {
+    --bg:#faf8f3; --card:#fff; --ink:#1a1a1a; --muted:#6b6b6b;
+    --line:#e6e1d6; --accent:#7a1f1f; --link:#1a4f8a;
+    --fs:1.5; /* 150% scaling per preference */
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#16171a; --card:#1f2125; --ink:#e8e6e1; --muted:#9a978f;
+             --line:#33363b; --accent:#e0a0a0; --link:#7fb0e8; }
+  }
+  html { font-size: calc(16px * var(--fs)); }
+  body { margin:0; background:var(--bg); color:var(--ink);
+          font-family: Georgia, 'Times New Roman', serif; line-height:1.5; }
+  header { position:sticky; top:0; background:var(--bg); border-bottom:2px solid var(--accent);
+            padding:0.6rem 1rem; z-index:10; display:flex; justify-content:space-between;
+            align-items:baseline; flex-wrap:wrap; gap:0.5rem; }
+  header h1 { font-size:1.25rem; margin:0; color:var(--accent); letter-spacing:0.5px; }
+  header .date { color:var(--muted); font-size:0.8rem; }
+  header button { font-size:0.7rem; cursor:pointer; background:var(--card);
+                   border:1px solid var(--line); color:var(--ink); padding:0.3rem 0.6rem;
+                   border-radius:6px; font-family:inherit; }
+  main { max-width:54rem; margin:0 auto; padding:1rem; }
+  section { margin-bottom:2rem; }
+  section h2 { font-size:1.05rem; color:var(--accent); border-bottom:1px solid var(--line);
+               padding-bottom:0.3rem; margin:1.5rem 0 0.8rem; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:8px;
+           padding:0.7rem 0.8rem; margin-bottom:0.7rem;
+           display:flex; gap:0.85rem; align-items:flex-start; }
+  .card .body { flex:1; min-width:0; }
+  .thumb { position:relative; flex:0 0 84px; width:84px; height:84px;
+            border-radius:12px; overflow:hidden; display:flex;
+            align-items:center; justify-content:center;
+            background:
+              radial-gradient(circle at 30% 25%, rgba(255,255,255,0.55), transparent 55%),
+              linear-gradient(135deg,
+                hsl(var(--h),85%,60%), hsl(calc(var(--h) + 75),90%,48%));
+            box-shadow:inset 0 0 0 1px rgba(0,0,0,0.08); transition:transform .12s; }
+  .card:hover .thumb { transform:rotate(-3deg) scale(1.06); }
+  .thumb .emoji { font-size:3rem; line-height:1;
+                   filter:drop-shadow(0 2px 3px rgba(0,0,0,0.35)); }
+  .thumb img { position:absolute; inset:0; width:100%; height:100%;
+                object-fit:cover; }
+  .card h3 { font-size:0.95rem; margin:0 0 0.3rem; line-height:1.35; }
+  .card h3 a { color:var(--link); text-decoration:none; }
+  .card h3 a:hover { text-decoration:underline; }
+  .summary { font-size:0.8rem; color:var(--ink); margin:0.2rem 0 0.5rem;
+              font-family: -apple-system, system-ui, sans-serif; opacity:0.85; }
+  .meta { display:flex; align-items:center; gap:0.8rem; font-size:0.7rem;
+           color:var(--muted); font-family:system-ui, sans-serif; }
+  .meta .src { font-weight:600; }
+  .meta .vote { margin-left:auto; }
+  .vote button { background:none; border:none; cursor:pointer; font-size:0.95rem;
+                  opacity:0.45; padding:0 0.15rem; }
+  .vote button:hover { opacity:0.9; }
+  .vote button.voted { opacity:1; transform:scale(1.15); }
+  footer { text-align:center; color:var(--muted); font-size:0.7rem; padding:2rem 1rem; }
+  footer a { color:var(--link); }
+</style>
+</head>
+<body>
+<header>
+  <div><h1>Research Morning Brief</h1><div class="date">Tuesday, December 8, 2026</div></div>
+  <div>
+    <button onclick="exportFeedback()">Export feedback</button>
+    <a href="archive/index.html"><button>Archive</button></a>
+  </div>
+</header>
+<main>
+    <section>
+      <h2>New Working Papers</h2>
+
+      <article class="card" data-id="6211fcdba038" data-source="arXiv econ">
+        <div class="thumb" style="--h:52"><span class="emoji">☂️</span></div>
+        <div class="body">
+          <h3><a href="https://arxiv.org/abs/2612.10970v1" target="_blank" rel="noopener">Whose Threshold? Ambiguity Aversion, Medical Testing, and Preventive Care under Health Insurance</a></h3>
+          <p class="summary">Clinicians evaluate diagnostic and predictive tests through a treatment threshold: a patient should be treated when the probability that treatment works exceeds it. We ask how this approach changes when patients are averse to ambiguity about how well a treatment works. In our model, a test tells the patient which model of efficacy is correct. We show that ambiguity enters the evaluation of a test </p>
+          <div class="meta">
+            <span class="src">arXiv econ</span>
+            <span class="age">32h ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('6211fcdba038','arXiv econ','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('6211fcdba038','arXiv econ','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="4b034d295dbc" data-source="arXiv econ">
+        <div class="thumb" style="--h:245"><span class="emoji">🤖</span></div>
+        <div class="body">
+          <h3><a href="https://arxiv.org/abs/2612.11415v1" target="_blank" rel="noopener">Chat-First Data Analytics</a></h3>
+          <p class="summary">Using natural language to drive data analysis is an old idea, but large language models (LLMs) have made it suddenly ubiquitous. A widely observed and concerning workflow has users upload a dataset to ChatGPT and ask for an analysis; the model generates and executes code on a remote virtual machine, producing results that are difficult to verify, difficult to reproduce, and incompatible with data-</p>
+          <div class="meta">
+            <span class="src">arXiv econ</span>
+            <span class="age">28h ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('4b034d295dbc','arXiv econ','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('4b034d295dbc','arXiv econ','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="ef02284dc7b9" data-source="arXiv q-fin">
+        <div class="thumb" style="--h:56"><span class="emoji">🤖</span></div>
+        <div class="body">
+          <h3><a href="https://arxiv.org/abs/2612.10760v1" target="_blank" rel="noopener">Beyond the Final IC: Recording and Benchmarking the Process of LLM Alpha Mining with QBX</a></h3>
+          <p class="summary">Benchmarks of LLM alpha mining score one dimension: the quality of the signal an agent ends with. How the agent got there is rarely recorded: what it tried, what failed and why, what it cost, how much was repeated, how the winner was chosen, and whether the winner can be executed again. QBX, a typed research API, makes every mining step a validated, content-addressed record, and a staged referee a</p>
+          <div class="meta">
+            <span class="src">arXiv q-fin</span>
+            <span class="age">34h ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('ef02284dc7b9','arXiv q-fin','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('ef02284dc7b9','arXiv q-fin','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="2c5d9d0c5d65" data-source="arXiv q-fin">
+        <div class="thumb" style="--h:189"><span class="emoji">📊</span></div>
+        <div class="body">
+          <h3><a href="https://arxiv.org/abs/2612.11507v1" target="_blank" rel="noopener">Forecasting Index Rebalancing with Private Inventories</a></h3>
+          <p class="summary">Index rebalancing changes the stocks in an index or their weights. In turn, funds that track it trade after the change announcement. These changes give traders a chance to profit by getting ahead of the funds. Consider two traders who trade twice and then must close their positions. Each knows its own initial holdings but learns about its rival&#x27;s from observed orders. Public forecasts of index mem</p>
+          <div class="meta">
+            <span class="src">arXiv q-fin</span>
+            <span class="age">27h ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('2c5d9d0c5d65','arXiv q-fin','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('2c5d9d0c5d65','arXiv q-fin','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="745d390aca26" data-source="arXiv econ">
+        <div class="thumb" style="--h:161"><span class="emoji">🔁</span></div>
+        <div class="body">
+          <h3><a href="https://arxiv.org/abs/2612.11318v1" target="_blank" rel="noopener">Measuring Change in Income Inequality: An Axiomatic Approach with Applications to Europe and USA</a></h3>
+          <p class="summary">While the measurement of income inequality has been studied extensively, the construction of indices specifically designed to measure changes in inequality remains largely unexplored. Changes in inequality are typically reported as percentage changes in an inequality index, making their magnitude dependent on the index&#x27;s scale. For example, between 1974 and 2001, the US Gini coefficient rose by 14</p>
+          <div class="meta">
+            <span class="src">arXiv econ</span>
+            <span class="age">29h ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('745d390aca26','arXiv econ','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('745d390aca26','arXiv econ','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="758e788e09ab" data-source="arXiv q-fin">
+        <div class="thumb" style="--h:184"><span class="emoji">🏠</span></div>
+        <div class="body">
+          <h3><a href="https://arxiv.org/abs/2612.10372v1" target="_blank" rel="noopener">Cost-aware inventory control in RFQ markets</a></h3>
+          <p class="summary">Inventory intervention links a dealer&#x27;s current exposure to future quoting opportunities and trading costs. We develop a self-financing framework that treats inventory as a controlled walker and evaluates partial exchange resets through continuation values. We then isolate the contribution of the intervention rule by matching predictive information, quote-price rules, parameter packages, and admis</p>
+          <div class="meta">
+            <span class="src">arXiv q-fin</span>
+            <span class="age">39h ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('758e788e09ab','arXiv q-fin','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('758e788e09ab','arXiv q-fin','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="adbaaac5d47a" data-source="arXiv q-fin">
+        <div class="thumb" style="--h:154"><span class="emoji">📄</span></div>
+        <div class="body">
+          <h3><a href="https://arxiv.org/abs/2612.10829v1" target="_blank" rel="noopener">Optimal Dynamic Prevention in the Classical Risk Model</a></h3>
+          <p class="summary">We consider a Cramér-Lundberg risk model in which an insurer can invest part of its premium income in preventive measures that reduce claim frequency and severity. In contrast to existing static models of prevention in ruin theory, the prevention level is not fixed in advance, but adjusted dynamically and it may reduce the frequency and the size of claims at the same time. In the resulting control</p>
+          <div class="meta">
+            <span class="src">arXiv q-fin</span>
+            <span class="age">34h ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('adbaaac5d47a','arXiv q-fin','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('adbaaac5d47a','arXiv q-fin','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="2cf889df8e6e" data-source="arXiv econ">
+        <div class="thumb" style="--h:249"><span class="emoji">📄</span></div>
+        <div class="body">
+          <h3><a href="https://arxiv.org/abs/2612.11677v1" target="_blank" rel="noopener">The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture</a></h3>
+          <p class="summary">In a competitive market for AI models, should it be possible to substantially outperform the best single model at a given price simply by combining cheaper models already on the market? Motivated by the no-arbitrage principle underlying the efficient market hypothesis from finance and economics, we formulate the AI Efficient Market Hypothesis (AIEMH): at any snapshot in time, simple ensembling met</p>
+          <div class="meta">
+            <span class="src">arXiv econ</span>
+            <span class="age">26h ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('2cf889df8e6e','arXiv econ','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('2cf889df8e6e','arXiv econ','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="7d344080a6a9" data-source="arXiv q-fin">
+        <div class="thumb" style="--h:256"><span class="emoji">🏠</span></div>
+        <div class="body">
+          <h3><a href="https://arxiv.org/abs/2612.11615v1" target="_blank" rel="noopener">Common shock multivariate Hawkes processes and multiscale statistical calibration</a></h3>
+          <p class="summary">We introduce a multivariate point process model with random jump sizes that combines two sources of dependence: an exogenous one, generated by Poisson-like common shocks whose effects reach the different components with random delays, and an endogenous one, generated by Hawkes excitation. In a locally stationary regime with time-varying baseline, we establish a law of large numbers and the converg</p>
+          <div class="meta">
+            <span class="src">arXiv q-fin</span>
+            <span class="age">26h ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('7d344080a6a9','arXiv q-fin','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('7d344080a6a9','arXiv q-fin','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="fda43d450268" data-source="arXiv q-fin">
+        <div class="thumb" style="--h:13"><span class="emoji">🤖</span></div>
+        <div class="body">
+          <h3><a href="https://arxiv.org/abs/2612.09851v1" target="_blank" rel="noopener">One Order, One Vote: How GRPO&#x27;s Reward Normalization Reweights an Execution Desk, Measured Exactly</a></h3>
+          <p class="summary">Reinforcement learning is widely used in quantitative finance, from execution and market making to hedging and LLM agents. Group Relative Policy Optimization (GRPO) standardizes rewards within each training instance before every update. We show that this default quietly changes what a trading desk optimizes. An execution desk cares about total, dollar-weighted cost, so large and risky orders shoul</p>
+          <div class="meta">
+            <span class="src">arXiv q-fin</span>
+            <span class="age">2d ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('fda43d450268','arXiv q-fin','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('fda43d450268','arXiv q-fin','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="c0f35495daad" data-source="arXiv econ">
+        <div class="thumb" style="--h:204"><span class="emoji">👷</span></div>
+        <div class="body">
+          <h3><a href="https://arxiv.org/abs/2612.11288v1" target="_blank" rel="noopener">Exposed does not mean hosed: understanding AI potential at work</a></h3>
+          <p class="summary">AI exposure measures are widely cited in media and policy discussions as evidence that AI will eliminate jobs, but this reading goes well beyond what they show. Exposure indicates where work could change, not whether, when or how change will occur. In this Perspective, we diagnose four failure modes in how exposure is measured and communicated: ambiguity about what is being measured, unquantified </p>
+          <div class="meta">
+            <span class="src">arXiv econ</span>
+            <span class="age">29h ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('c0f35495daad','arXiv econ','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('c0f35495daad','arXiv econ','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="b2feb07c52ce" data-source="arXiv econ">
+        <div class="thumb" style="--h:8"><span class="emoji">👷</span></div>
+        <div class="body">
+          <h3><a href="https://arxiv.org/abs/2612.11213v1" target="_blank" rel="noopener">Who Bears the Markdown?</a></h3>
+          <p class="summary">We estimate a production function on Portuguese administrative data to measure each worker&#x27;s markdown (marginal product over pay) without a wage-setting model. We find that marginal products vary mostly across firms and pay mostly across workers, so markdowns differ widely both within and across employers. Inside the firm, coworker differences account for 39 percent of markdown variance and mainly</p>
+          <div class="meta">
+            <span class="src">arXiv econ</span>
+            <span class="age">30h ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('b2feb07c52ce','arXiv econ','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('b2feb07c52ce','arXiv econ','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="44f753bd4db8" data-source="arXiv econ">
+        <div class="thumb" style="--h:323"><span class="emoji">📄</span></div>
+        <div class="body">
+          <h3><a href="https://arxiv.org/abs/2612.11166v1" target="_blank" rel="noopener">An Economic Model of Consensus on Distributed Ledgers</a></h3>
+          <p class="summary">We develop an economic framework with explicit incentive considerations for analyzing the Byzantine fault tolerance (BFT) problem. A novel contribution is to capture Byzantine nodes&#x27; arbitrary actions by \textit{Knightian uncertainty} and non-Byzantine nodes&#x27; responses by \textit{ambiguity aversion}, under which we formalize the consensus formation process in a dynamic game with preplay communicat</p>
+          <div class="meta">
+            <span class="src">arXiv econ</span>
+            <span class="age">30h ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('44f753bd4db8','arXiv econ','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('44f753bd4db8','arXiv econ','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="fd95144e8ffc" data-source="arXiv econ">
+        <div class="thumb" style="--h:92"><span class="emoji">🧾</span></div>
+        <div class="body">
+          <h3><a href="https://arxiv.org/abs/2612.11165v1" target="_blank" rel="noopener">Ramsey Taxation and Public Debt in Continuous Time</a></h3>
+          <p class="summary">We study continuous-time Ramsey taxation with Markov government spending, distortionary labor taxes, and risk-free debt. Quasi-linear preferences yield a state-constrained control problem. We prove existence of optimal policies, comparison for the coupled HJB system, and interior \(C^{1,1}\) regularity, yielding unique fiscal feedback and a compensated-jump Euler equation. Under irreducibility and</p>
+          <div class="meta">
+            <span class="src">arXiv econ</span>
+            <span class="age">30h ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('fd95144e8ffc','arXiv econ','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('fd95144e8ffc','arXiv econ','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+    </section>
+    <section>
+      <h2>Just-Published Journal Articles</h2>
+
+      <article class="card" data-id="7933295b2876" data-source="Journal of Financial Economics">
+        <div class="thumb" style="--h:273"><span class="emoji">📚</span></div>
+        <div class="body">
+          <h3><a href="https://doi.org/10.1016/j.jfineco.2026.104395" target="_blank" rel="noopener">Time-series efficient factors</a></h3>
+          <p class="summary">Ehsani, Kozak, Linnainmaa</p>
+          <div class="meta">
+            <span class="src">Journal of Financial Economics</span>
+            <span class="age">-554h ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('7933295b2876','Journal of Financial Economics','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('7933295b2876','Journal of Financial Economics','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="e6bfed56dfe0" data-source="Journal of Financial Economics">
+        <div class="thumb" style="--h:253"><span class="emoji">🏦</span></div>
+        <div class="body">
+          <h3><a href="https://doi.org/10.1016/j.jfineco.2026.104413" target="_blank" rel="noopener">FinTech lending to borrowers with no credit history</a></h3>
+          <p class="summary">Chioda, Gertler, Higgins, Medina</p>
+          <div class="meta">
+            <span class="src">Journal of Financial Economics</span>
+            <span class="age">-554h ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('e6bfed56dfe0','Journal of Financial Economics','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('e6bfed56dfe0','Journal of Financial Economics','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="3667e7f579cf" data-source="Review of Financial Studies">
+        <div class="thumb" style="--h:103"><span class="emoji">🧾</span></div>
+        <div class="body">
+          <h3><a href="https://doi.org/10.1093/rfs/hhag107" target="_blank" rel="noopener">Capital Controls, Corporate Debt, and Real Effects: Evidence from Boom and Crisis Times</a></h3>
+          <p class="summary">Fabiani, Piñeros, Peydró, Soto. Abstract We analyze the effects of capital controls on corporate debt and associated real effects. For identification, we exploit a tax on foreign currency (FX) debt inflows in Colombia, the Global Financial Crisis, and firm-level and loan-level administrative data sets. Around the policy change, capital controls reduce FX debt inflows. Firms that borrowed FX from f</p>
+          <div class="meta">
+            <span class="src">Review of Financial Studies</span>
+            <span class="age">21h ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('3667e7f579cf','Review of Financial Studies','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('3667e7f579cf','Review of Financial Studies','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="1fe2a159646a" data-source="Journal of Financial Economics">
+        <div class="thumb" style="--h:193"><span class="emoji">🏦</span></div>
+        <div class="body">
+          <h3><a href="https://doi.org/10.1016/j.jfineco.2026.104396" target="_blank" rel="noopener">Bond funds and credit risk</a></h3>
+          <p class="summary">Choi, Dasgupta, Oh</p>
+          <div class="meta">
+            <span class="src">Journal of Financial Economics</span>
+            <span class="age">-554h ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('1fe2a159646a','Journal of Financial Economics','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('1fe2a159646a','Journal of Financial Economics','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="5be65acd06cf" data-source="Journal of Financial Economics">
+        <div class="thumb" style="--h:306"><span class="emoji">🦈</span></div>
+        <div class="body">
+          <h3><a href="https://doi.org/10.1016/j.jfineco.2026.104406" target="_blank" rel="noopener">The rise of anti-activist poison pills</a></h3>
+          <p class="summary">Eldar, Kirmse, Wittry</p>
+          <div class="meta">
+            <span class="src">Journal of Financial Economics</span>
+            <span class="age">-554h ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('5be65acd06cf','Journal of Financial Economics','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('5be65acd06cf','Journal of Financial Economics','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="3eaf93b6396b" data-source="Journal of Financial Economics">
+        <div class="thumb" style="--h:219"><span class="emoji">📜</span></div>
+        <div class="body">
+          <h3><a href="https://doi.org/10.1016/j.jfineco.2026.104414" target="_blank" rel="noopener">Corporate bond flipping</a></h3>
+          <p class="summary">Nikolova, Wang</p>
+          <div class="meta">
+            <span class="src">Journal of Financial Economics</span>
+            <span class="age">-554h ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('3eaf93b6396b','Journal of Financial Economics','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('3eaf93b6396b','Journal of Financial Economics','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="77332924b24b" data-source="Journal of Financial Economics">
+        <div class="thumb" style="--h:241"><span class="emoji">🌱</span></div>
+        <div class="body">
+          <h3><a href="https://doi.org/10.1016/j.jfineco.2026.104404" target="_blank" rel="noopener">Populism, polarization and green investment</a></h3>
+          <p class="summary">Anderson, Robinson</p>
+          <div class="meta">
+            <span class="src">Journal of Financial Economics</span>
+            <span class="age">-554h ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('77332924b24b','Journal of Financial Economics','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('77332924b24b','Journal of Financial Economics','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="e522cfcd34d6" data-source="Journal of Financial Economics">
+        <div class="thumb" style="--h:335"><span class="emoji">🧠</span></div>
+        <div class="body">
+          <h3><a href="https://doi.org/10.1016/j.jfineco.2026.104402" target="_blank" rel="noopener">Carbon home bias</a></h3>
+          <p class="summary">Bolton, Eskildsen, Kacperczyk</p>
+          <div class="meta">
+            <span class="src">Journal of Financial Economics</span>
+            <span class="age">-554h ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('e522cfcd34d6','Journal of Financial Economics','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('e522cfcd34d6','Journal of Financial Economics','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="94a85d6eb966" data-source="Journal of Financial Economics">
+        <div class="thumb" style="--h:109"><span class="emoji">🏦</span></div>
+        <div class="body">
+          <h3><a href="https://doi.org/10.1016/j.jfineco.2026.104417" target="_blank" rel="noopener">Keep calm and bank on: Bank run risks and the role of public communication</a></h3>
+          <p class="summary">Sandri, Grigoli, Gorodnichenko, Coibion</p>
+          <div class="meta">
+            <span class="src">Journal of Financial Economics</span>
+            <span class="age">-554h ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('94a85d6eb966','Journal of Financial Economics','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('94a85d6eb966','Journal of Financial Economics','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="24f8dd5729dc" data-source="Journal of Financial Economics">
+        <div class="thumb" style="--h:205"><span class="emoji">🏦</span></div>
+        <div class="body">
+          <h3><a href="https://doi.org/10.1016/j.jfineco.2026.104400" target="_blank" rel="noopener">The role of financial markets in the unraveling of credit</a></h3>
+          <p class="summary">Asparouhova, Bossaerts, Tran</p>
+          <div class="meta">
+            <span class="src">Journal of Financial Economics</span>
+            <span class="age">-554h ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('24f8dd5729dc','Journal of Financial Economics','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('24f8dd5729dc','Journal of Financial Economics','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+    </section>
+    <section>
+      <h2>Macro &amp; Markets</h2>
+
+      <article class="card" data-id="9f47e2b915d7" data-source="FT Alphaville">
+        <div class="thumb" style="--h:66"><span class="emoji">📜</span></div>
+        <div class="body">
+          <h3><a href="https://www.ft.com/content/4f5ecd17-c590-4bcc-9d8f-7762ee707d30" target="_blank" rel="noopener">Oracle bonds are too big to flail</a></h3>
+          <p class="summary">Investors price this angel as fallen</p>
+          <div class="meta">
+            <span class="src">FT Alphaville</span>
+            <span class="age">8h ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('9f47e2b915d7','FT Alphaville','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('9f47e2b915d7','FT Alphaville','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="f2535b9df4ec" data-source="FT Alphaville">
+        <div class="thumb" style="--h:11"><span class="emoji">🏎️</span></div>
+        <div class="body">
+          <h3><a href="https://www.ft.com/content/f27f4db9-2e28-4cd5-ac78-ee364b0d7e69" target="_blank" rel="noopener">Alphaville LLC releases its 2027 Outlook</a></h3>
+          <p class="summary">Years for no fears</p>
+          <div class="meta">
+            <span class="src">FT Alphaville</span>
+            <span class="age">10h ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('f2535b9df4ec','FT Alphaville','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('f2535b9df4ec','FT Alphaville','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="d0ebff6aaee9" data-source="FT Alphaville">
+        <div class="thumb" style="--h:23"><span class="emoji">🌍</span></div>
+        <div class="body">
+          <h3><a href="https://www.ft.com/content/be4f4c78-1991-4c28-9b67-b8c09df1d9f1" target="_blank" rel="noopener">FTAV’s further reading</a></h3>
+          <p class="summary">Letterboxd; wealth transfers; social sciences; start-ups; War Thunder; Middle Earth; Magnetar; and The Ring</p>
+          <div class="meta">
+            <span class="src">FT Alphaville</span>
+            <span class="age">15h ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('d0ebff6aaee9','FT Alphaville','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('d0ebff6aaee9','FT Alphaville','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="076b2f041fc9" data-source="FT Alphaville">
+        <div class="thumb" style="--h:191"><span class="emoji">🌍</span></div>
+        <div class="body">
+          <h3><a href="https://www.ft.com/content/0837230a-8f8b-43de-ba6c-32244907fd2b" target="_blank" rel="noopener">And the FTAV charts quiz winner isn’t…</a></h3>
+          <p class="summary">Hat’s off</p>
+          <div class="meta">
+            <span class="src">FT Alphaville</span>
+            <span class="age">27h ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('076b2f041fc9','FT Alphaville','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('076b2f041fc9','FT Alphaville','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="7c4b7c7d71c6" data-source="FT Alphaville">
+        <div class="thumb" style="--h:68"><span class="emoji">🌍</span></div>
+        <div class="body">
+          <h3><a href="https://www.ft.com/content/91fc810a-80fa-4e8d-af75-ccc07eadbf32" target="_blank" rel="noopener">FTAV’s further reading</a></h3>
+          <p class="summary">Buy-side x AI; Nvidia; trade; urine; uranium; Manchester City; leather jackets; Spain; and Bliss</p>
+          <div class="meta">
+            <span class="src">FT Alphaville</span>
+            <span class="age">38h ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('7c4b7c7d71c6','FT Alphaville','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('7c4b7c7d71c6','FT Alphaville','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="aa785e18bb10" data-source="FT Alphaville">
+        <div class="thumb" style="--h:54"><span class="emoji">🏦</span></div>
+        <div class="body">
+          <h3><a href="https://www.ft.com/content/5ff0270f-81bd-4644-8771-d7b1c0417c61" target="_blank" rel="noopener">The limits to Strategy’s radical transparency</a></h3>
+          <p class="summary">Digital credit crunch</p>
+          <div class="meta">
+            <span class="src">FT Alphaville</span>
+            <span class="age">39h ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('aa785e18bb10','FT Alphaville','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('aa785e18bb10','FT Alphaville','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="5c685d9e5389" data-source="Federal Reserve Press">
+        <div class="thumb" style="--h:109"><span class="emoji">🧾</span></div>
+        <div class="body">
+          <h3><a href="https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm" target="_blank" rel="noopener">Federal Reserve Board announces approval of application by First Bancorp</a></h3>
+          <p class="summary">Federal Reserve Board announces approval of application by First Bancorp</p>
+          <div class="meta">
+            <span class="src">Federal Reserve Press</span>
+            <span class="age">3d ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('5c685d9e5389','Federal Reserve Press','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('5c685d9e5389','Federal Reserve Press','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+    </section>
+    <section>
+      <h2>Rumors &amp; Chatter</h2>
+
+      <article class="card" data-id="0623505d9135" data-source="Marginal Revolution">
+        <div class="thumb" style="--h:136"><span class="emoji">🪙</span></div>
+        <div class="body">
+          <h3><a href="https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-598.html?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=tuesday-assorted-links-598" target="_blank" rel="noopener">Tuesday assorted links</a></h3>
+          <p class="summary">1. AI-driven growth and the change in the primary deficit? 2. A Matt Clancy scenario for semi-explosive growth. 3. Fertility and status correlations, across the American decades. 4. Latin America embraces data centers (WSJ). 5. “AURA is physical AI brought into the IVF lab, a system that perceives, reasons, and executes the 200-plus precise steps […] The post Tuesday assorted links appeared first </p>
+          <div class="meta">
+            <span class="src">Marginal Revolution</span>
+            <span class="age">4h ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('0623505d9135','Marginal Revolution','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('0623505d9135','Marginal Revolution','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="dd4f7c3b73c3" data-source="Marginal Revolution">
+        <div class="thumb" style="--h:124"><span class="emoji">🧾</span></div>
+        <div class="body">
+          <h3><a href="https://marginalrevolution.com/marginalrevolution/2026/12/not-the-worst-news-2.html?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=not-the-worst-news-2" target="_blank" rel="noopener">Not the worst news</a></h3>
+          <p class="summary">Productivity trends are especially important to view over the longer-term, nonetheless: U.S. nonfarm business labor productivity grew at a 4.9% annualized rate in the third quarter of 2026, revised sharply up from the initial 3.6% estimate, according to the Bureau of Labor Statistics. Here is the link. The post Not the worst news appeared first on Marginal REVOLUTION .</p>
+          <div class="meta">
+            <span class="src">Marginal Revolution</span>
+            <span class="age">6h ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('dd4f7c3b73c3','Marginal Revolution','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('dd4f7c3b73c3','Marginal Revolution','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="5793af79bc1c" data-source="Marginal Revolution">
+        <div class="thumb" style="--h:319"><span class="emoji">🪙</span></div>
+        <div class="body">
+          <h3><a href="https://marginalrevolution.com/marginalrevolution/2026/12/classical-music-listening-in-2026.html?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=classical-music-listening-in-2026" target="_blank" rel="noopener">Classical music listening in 2026</a></h3>
+          <p class="summary">This has been one of my very best years for listening to classical music, most of all thanks to advanced AI models. I have learned so much more per week than ever before (sorry Bitcoin holders!). As for listening on disc or online this year, here is what struck me the most. Most but not […] The post Classical music listening in 2026 appeared first on Marginal REVOLUTION .</p>
+          <div class="meta">
+            <span class="src">Marginal Revolution</span>
+            <span class="age">15h ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('5793af79bc1c','Marginal Revolution','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('5793af79bc1c','Marginal Revolution','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="8b8e6d643c2e" data-source="Marginal Revolution">
+        <div class="thumb" style="--h:165"><span class="emoji">🧾</span></div>
+        <div class="body">
+          <h3><a href="https://marginalrevolution.com/marginalrevolution/2026/12/questions-that-are-rarely-asked-23.html?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=questions-that-are-rarely-asked-23" target="_blank" rel="noopener">Questions that are rarely asked</a></h3>
+          <p class="summary">every human being on earth is going to die in 24 hours unless you press a button that sentences a random person to an eternity (INFINITY YEARS) in a locked room. do you press the button? Here are the poll results. Obviously you should press the button, as positive and negative utilities do not in […] The post Questions that are rarely asked appeared first on Marginal REVOLUTION .</p>
+          <div class="meta">
+            <span class="src">Marginal Revolution</span>
+            <span class="age">13h ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('8b8e6d643c2e','Marginal Revolution','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('8b8e6d643c2e','Marginal Revolution','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="780c39ba93d3" data-source="Marginal Revolution">
+        <div class="thumb" style="--h:9"><span class="emoji">📊</span></div>
+        <div class="body">
+          <h3><a href="https://marginalrevolution.com/marginalrevolution/2026/12/structural-macroeconomics-with-ai-agents.html?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=structural-macroeconomics-with-ai-agents" target="_blank" rel="noopener">Structural Macroeconomics with AI Agents</a></h3>
+          <p class="summary">We propose a method for estimating and simulating dynamic structural models in which the rational-expectations decision rule is replaced by the forward pass of a pre-trained large language model. We consider a calibrated two-asset life-cycle model of consumption and saving with unemployment risk. We hold the economic environment and estimation targets strictly fixed, while replacing […] The post S</p>
+          <div class="meta">
+            <span class="src">Marginal Revolution</span>
+            <span class="age">33h ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('780c39ba93d3','Marginal Revolution','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('780c39ba93d3','Marginal Revolution','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="2636872a05cd" data-source="Marginal Revolution">
+        <div class="thumb" style="--h:167"><span class="emoji">📈</span><img src="https://marginalrevolution.com/wp-content/uploads/2026/12/gas_field_surplus-1024x632.png" loading="lazy" alt="" onerror="this.remove()"></div>
+        <div class="body">
+          <h3><a href="https://marginalrevolution.com/marginalrevolution/2026/12/the-economics-of-trinity-who-really-benefits-from-a-giant-gas-discovery.html?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=the-economics-of-trinity-who-really-benefits-from-a-giant-gas-discovery" target="_blank" rel="noopener">The Economics of Trinity: Who Really Benefits from a Giant Gas Discovery?</a></h3>
+          <p class="summary">The new Netflix thriller, Trinity, opens with three world powers converging on a region near the Antarctic in order to take control of a giant, newly-discovered, gas field. As an economist, my reaction was meh–just let the lowest cost producer control the field and the world’s consumers will be the ones to gain. Here’s the […] The post The Economics of Trinity: Who Really Benefits from a Giant Gas</p>
+          <div class="meta">
+            <span class="src">Marginal Revolution</span>
+            <span class="age">32h ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('2636872a05cd','Marginal Revolution','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('2636872a05cd','Marginal Revolution','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="b18dbf3fc64d" data-source="Marginal Revolution">
+        <div class="thumb" style="--h:239"><span class="emoji">🧾</span></div>
+        <div class="body">
+          <h3><a href="https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-589.html?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=monday-assorted-links-589" target="_blank" rel="noopener">Monday assorted links</a></h3>
+          <p class="summary">1. Embarrassment. Uh oh. And from a lawyer. And more yet. And an AI investigation. And some biting comments from Ben Ansell. 2. How did octopus brains get so big? (NYT) 3. Our World in Data is hiring a writer. 4. NYT obituary for La Monte Young. 5. Ethan Mollick: “We will need to reconstruct […] The post Monday assorted links appeared first on Marginal REVOLUTION .</p>
+          <div class="meta">
+            <span class="src">Marginal Revolution</span>
+            <span class="age">28h ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('b18dbf3fc64d','Marginal Revolution','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('b18dbf3fc64d','Marginal Revolution','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="f58567d17ed4" data-source="Marginal Revolution">
+        <div class="thumb" style="--h:271"><span class="emoji">📊</span></div>
+        <div class="body">
+          <h3><a href="https://marginalrevolution.com/marginalrevolution/2026/12/ideas-that-were-surprisingly-early-or-late.html?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=ideas-that-were-surprisingly-early-or-late" target="_blank" rel="noopener">Ideas that were surprisingly early, or late</a></h3>
+          <p class="summary">Here are a few ideas or practices that came surprisingly early: Smelting copper in furnaces at 1100 degrees Celsius, in 3500 BC Babylonians can forecast eclipses decades in advance, 700 BC Cataract surgery in Inda, 600 BC Eratosthenos estimates the circumference of Earth with reasonable accuracy And for the surprisingly late: Double-entry bookkeeping, from the […] The post Ideas that were surprisi</p>
+          <div class="meta">
+            <span class="src">Marginal Revolution</span>
+            <span class="age">38h ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('f58567d17ed4','Marginal Revolution','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('f58567d17ed4','Marginal Revolution','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+    </section>
+    <section>
+      <h2>From the Periphery</h2>
+
+      <article class="card" data-id="e57e32f7c1be" data-source="Hacker News Front Page">
+        <div class="thumb" style="--h:330"><span class="emoji">✨</span></div>
+        <div class="body">
+          <h3><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" target="_blank" rel="noopener">Nano Banana 3</a></h3>
+          <p class="summary">Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/ Comments URL: https://news.ycombinator.com/item?id=50810966 Points: 607 # Comments: 310</p>
+          <div class="meta">
+            <span class="src">Hacker News Front Page</span>
+            <span class="age">4h ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('e57e32f7c1be','Hacker News Front Page','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('e57e32f7c1be','Hacker News Front Page','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="bb3d53942d34" data-source="Hacker News Front Page">
+        <div class="thumb" style="--h:331"><span class="emoji">✨</span></div>
+        <div class="body">
+          <h3><a href="https://openrouter.ai/state-of-ai/2026" target="_blank" rel="noopener">State of AI, 2026</a></h3>
+          <p class="summary">Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 180 # Comments: 65</p>
+          <div class="meta">
+            <span class="src">Hacker News Front Page</span>
+            <span class="age">4h ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('bb3d53942d34','Hacker News Front Page','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('bb3d53942d34','Hacker News Front Page','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="37665dd0a2ca" data-source="Nautilus">
+        <div class="thumb" style="--h:85"><span class="emoji">🧾</span><img src="https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/AdobeStock_548085628.jpeg?w=564" loading="lazy" alt="" onerror="this.remove()"></div>
+        <div class="body">
+          <h3><a href="https://nautil.us/everyone-is-a-suspect-in-the-age-of-ai-private-eyes-1287450/" target="_blank" rel="noopener">Everyone is a Suspect in the Age of AI Private Eyes</a></h3>
+          <p class="summary">AI is tearing down the wall that kept ordinary people obscure The post Everyone is a Suspect in the Age of AI Private Eyes appeared first on Nautilus .</p>
+          <div class="meta">
+            <span class="src">Nautilus</span>
+            <span class="age">4h ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('37665dd0a2ca','Nautilus','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('37665dd0a2ca','Nautilus','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="8e1fcb44597f" data-source="Nautilus">
+        <div class="thumb" style="--h:331"><span class="emoji">🧾</span><img src="https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_2837752349.jpg?w=564" loading="lazy" alt="" onerror="this.remove()"></div>
+        <div class="body">
+          <h3><a href="https://nautil.us/rocks-remember-their-stress-and-it-makes-them-more-resilient-1287459/" target="_blank" rel="noopener">Rocks Remember Their Stress—And it Makes Them More Resilient</a></h3>
+          <p class="summary">Rocks, they’re just like us The post Rocks Remember Their Stress—And it Makes Them More Resilient appeared first on Nautilus .</p>
+          <div class="meta">
+            <span class="src">Nautilus</span>
+            <span class="age">0h ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('8e1fcb44597f','Nautilus','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('8e1fcb44597f','Nautilus','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="3b5f1d7e4871" data-source="Nautilus">
+        <div class="thumb" style="--h:93"><span class="emoji">🏠</span><img src="https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/02-single.jpg?w=564" loading="lazy" alt="" onerror="this.remove()"></div>
+        <div class="body">
+          <h3><a href="https://nautil.us/witness-the-wonder-of-the-first-gelatinous-semi-transparent-glass-salp-to-live-exclusively-in-the-deep-sea-1287436/" target="_blank" rel="noopener">Witness the Wonder of the First Gelatinous, Semi-transparent Glass Salp to Live Exclusively in the Deep Sea</a></h3>
+          <p class="summary">Send a roving robotic camera down into the deep sea, and there’s a good chance it’ll capture some weird and wonderful sights —and very often a new species or two as well. A study just published in the journal Marine Biodiversity details the recently discovered Vitreosalpa gemini , found in the depths of the Monterey Canyon off the California coast (some of these marine critters were uncovered as d</p>
+          <div class="meta">
+            <span class="src">Nautilus</span>
+            <span class="age">6h ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('3b5f1d7e4871','Nautilus','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('3b5f1d7e4871','Nautilus','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="0c25b30588f8" data-source="Nautilus">
+        <div class="thumb" style="--h:123"><span class="emoji">🧾</span><img src="https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/GD4A2193.jpg?w=564" loading="lazy" alt="" onerror="this.remove()"></div>
+        <div class="body">
+          <h3><a href="https://nautil.us/how-pigeons-warn-each-other-of-danger-with-just-a-glance-1287440/" target="_blank" rel="noopener">How Pigeons Warn Each Other of Danger with Just a Glance</a></h3>
+          <p class="summary">It can be a matter of life and death The post How Pigeons Warn Each Other of Danger with Just a Glance appeared first on Nautilus .</p>
+          <div class="meta">
+            <span class="src">Nautilus</span>
+            <span class="age">1h ago</span>
+            <span class="vote">
+              <button class="up" onclick="vote('0c25b30588f8','Nautilus','up',this)">&#128077;</button>
+              <button class="down" onclick="vote('0c25b30588f8','Nautilus','down',this)">&#128078;</button>
+            </span>
+          </div>
+        </div>
+      </article>
+    </section>
+</main>
+<footer>
+  Built 2026-12-08 21:05 UTC &middot; rebuilds daily ~5:00am ET &middot;
+  thumbs are saved in your browser; click <em>Export feedback</em> to tune ranking.
+</footer>
+<script>
+const KEY = 'rmb_feedback';
+function load() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch(e) { return {}; } }
+function save(o) { localStorage.setItem(KEY, JSON.stringify(o)); }
+function vote(id, source, dir, btn) {
+  const o = load();
+  if (o[id] && o[id].vote === dir) { delete o[id]; }
+  else { o[id] = { id, source, vote: dir, ts: new Date().toISOString() }; }
+  save(o);
+  const card = btn.closest('.card');
+  card.querySelectorAll('.vote button').forEach(b => b.classList.remove('voted'));
+  if (o[id]) btn.classList.add('voted');
+}
+function exportFeedback() {
+  const o = load();
+  const votes = Object.values(o);
+  const blob = new Blob([JSON.stringify({votes}, null, 2)], {type:'application/json'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'feedback.json';
+  a.click();
+}
+// Re-apply any votes stored locally that the server build didn't yet know about.
+window.addEventListener('DOMContentLoaded', () => {
+  const o = load();
+  document.querySelectorAll('.card').forEach(card => {
+    const id = card.dataset.id;
+    if (o[id]) {
+      const sel = o[id].vote === 'up' ? '.up' : '.down';
+      const b = card.querySelector('.vote ' + sel);
+      if (b) b.classList.add('voted');
+    }
+  });
+});
+</script>
+</body>
+</html>
